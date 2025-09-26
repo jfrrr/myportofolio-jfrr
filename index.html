@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio 𝕵𝖆𝖋𝖆𝖗𝖗</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+</head>
+
+<body>
+    <canvas id="canvas"></canvas>
+
+    <nav>
+        <div class="menu-toggle" id="menuToggle">☰</div> <!-- Tambahkan ini -->
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#historys">History</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <section id="home">
+        <div class="home-image">
+            <img src="./gambar/selfi2.jpg" alt="Foto Anda" />
+        </div>
+        <div class="home-content">
+            <h1>Welcome to Portfolio Maulana Jafar Sidiq</h1>
+            <p>Web Developer & Student</p>
+        </div>
+    </section>
+
+
+    <!-- About Me Section - New -->
+    <section id="about">
+        <div class="about-image">
+            <img src="./gambar/selfi.jpg" alt="Maulana Jafar Sidiq" />
+        </div>
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+                Halo! Saya <span class="highlight">Maulana Jafar Sidiq</span>, seorang siswa yang bersekolah di
+                <span class="highlight">SMKN 69 Jakarta</span> dengan jurusan <span class="highlight">Sistem Informasi
+                    Jaringan dan Aplikasi.</span>
+            </p>
+            <p>
+                Saya memiliki passion yang besar dalam dunia teknologi, khususnya dalam pengembangan web.
+                Dengan semangat belajar yang tinggi, saya terus mengasah kemampuan dalam berbagai bahasa
+                pemrograman dan framework modern.
+            </p>
+            <p>
+                Selain fokus pada akademik, saya juga aktif dalam berbagai organisasi sekolah yang membantu
+                mengembangkan kemampuan kepemimpinan dan kerjasama tim. Saya percaya bahwa kombinasi antara
+                <span class="highlight">technical skills</span> dan <span class="highlight">soft skills</span>
+                adalah kunci untuk menjadi developer yang sukses.
+            </p>
+            <p>
+                Visi saya adalah menjadi seorang full-stack developer yang dapat menciptakan solusi teknologi
+                yang bermanfaat bagi masyarakat luas.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience Section - Updated from old About -->
+    <section id="experience">
+        <h2>My Experience</h2>
+        <div class="running-text" id="runningText">
+            Selama perjalanan pendidikan saya, saya telah aktif dalam beberapa organisasi <br>
+            yang memberikan pengalaman berharga dalam kepemimpinan dan kerjasama tim <br>
+            Berikut adalah organisasi yang pernah saya ikuti:
+        </div>
+
+        <div class="experience-container">
+            <div class="experience-card-wrapper">
+                <div class="experience-card">
+                    <img src="./gambar/osis.jpg" alt="OSIS SMP Attahiriyah">
+                </div>
+                <div class="experience-text">
+                    <h3>OSIS SMP Assyahiriyah Attahiriyah</h3>
+                    <h3>2021 - 2022</h3>
+                    <p>Saya menjadi anggota OSIS di SMP Assyahiriyah Attahiriyah dan menjadi pondasi utama tentang
+                        organisasi serta
+                        kepemimpinan.</p>
+                </div>
+            </div>
+
+            <div class="experience-card-wrapper">
+                <div class="experience-card">
+                    <img src="./gambar/paskibra.jpg" alt="Paskibra">
+                </div>
+                <div class="experience-text">
+                    <h3>Paskibra SMKN 69 Jakarta</h3>
+                    <h3>2024 - 2025</h3>
+                    <p>Saya masuk dalam ekstrakurikuler Paskibra SMKN 69 Jakarta yang mengajarkan tentang keluarga,
+                        kerja keras,
+                        kedisiplinan.</p>
+                </div>
+            </div>
+
+            <div class="experience-card-wrapper">
+                <div class="experience-card">
+                    <img src="./gambar/mpk.jpg" alt="MPK">
+                </div>
+                <div class="experience-text">
+                    <h3>MPK SMKN 69 Jakarta</h3>
+                    <h3>2024 - 2025</h3>
+                    <p>Saya menjabat sebagai salah satu anggota MPK SMKN 69 Jakarta dan belajar tentang tanggung jawab,
+                        public speaking dan
+                        pemerintahan siswa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-intro">
+            Sebagai seorang Web Developer dan Aktivis Organisasi, saya memiliki keahlian dalam berbagai teknologi,
+            bahasa pemrograman yang
+            memungkinkan saya untuk membuat website yang menarik dan fungsional, dan sebagai Aktivis Organisasi yang
+            memiliki keahlian seperti
+            Public Speaking, Leadership, dan tanggung jawab yang berguna dalam dunia Industri
+        </div>
+        <div class="skills-container">
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <div class="skill-name">HTML5</div>
+                <div class="skill-description">Struktur dan semantik web modern</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="90"></div>
+                </div>
+                <div class="skill-percentage">90%</div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <div class="skill-name">CSS3</div>
+                <div class="skill-description">Styling dan animasi responsif</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="85"></div>
+                </div>
+                <div class="skill-percentage">85%</div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-description">Interaktivitas dan logika dinamis</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="50"></div>
+                </div>
+                <div class="skill-percentage">50%</div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚛️</div>
+                <div class="skill-name">React</div>
+                <div class="skill-description">Framework untuk UI modern</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="35"></div>
+                </div>
+                <div class="skill-percentage">35%</div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎯</div>
+                <div class="skill-name">Artificial intelligence</div>
+                <div class="skill-description">Mencari Banyak Saran dan Referensi</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="85"></div>
+                </div>
+                <div class="skill-percentage">85%</div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🧠</div>
+                <div class="skill-name">Leadership</div>
+                <div class="skill-description">Mampu mengambil keputusan dan mengarahkan tim menuju tujuan</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="80"></div>
+                </div>
+                <div class="skill-percentage">80%</div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎤</div>
+                <div class="skill-name">Public Speaking</div>
+                <div class="skill-description">Kemampuan berbicara di depan umum dengan percaya diri dan jelas.</div>
+                <div class="skill-level">
+                    <div class="skill-progress" data-width="80"></div>
+                </div>
+                <div class="skill-percentage">80%</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="history" id="historys">
+        <h1>Education History</h1>
+        <div class="history-container">
+            <div class="history-card">
+                <img src="./gambar/alwat.jpg" alt="MI Al Wathoniah 44">
+                <div class="history-info">
+                    <h3>MI Al Wathoniah 44</h3>
+                    <p>Saya bersekolah di sini selama 6 tahun dan mendapatkan pondasi pendidikan yang kuat.</p>
+                </div>
+            </div>
+            <div class="history-card">
+                <img src="./gambar/att.jpg" alt="SMP Assyahiriyah Attahiriyah">
+                <div class="history-info">
+                    <h3>SMP Assyahiriyah Attahiriyah</h3>
+                    <p>Melanjutkan pendidikan menengah dan aktif dalam organisasi OSIS.</p>
+                </div>
+            </div>
+            <div class="history-card">
+                <img src="./gambar/namsel.jpg" alt="SMK Negeri 69 Jakarta">
+                <div class="history-info">
+                    <h3>SMK Negeri 69 Jakarta</h3>
+                    <p>Saat ini sedang menempuh pendidikan di jurusan Sistem Informasi Jaringan dan Aplikasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="./gambar/lirik lagu.png" alt="Project 1">
+                <h3>Website MyMusic</h3>
+                <p>Website MyMusic pribadi yang berisikan lagu Rahasia Hati - Nidji</p>
+                <a href="https://mymusic-jfrr.netlify.app" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="./gambar/Screenshot (111).png" alt="Project 2">
+                <h3> Website Boboiboy Sori</h3>
+                <p>Website Boboiboy Sori yang berisikan video series Sori yang tersedia di YouTube</p>
+                <a href="https://boboiboy-sori-by-jfr.vercel.app/" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-form">
+            <form>
+                <input name="name" type="text" placeholder="Name" required>
+                <input name="email" type="email" placeholder="Email" required>
+                <textarea name="message" placeholder="Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    Maulana Jafar Sidiq
+                </div>
+
+                <div class="social-links">
+                    <a href="https://instagram.com/jaadiq_14" target="_blank" class="social-link instagram"
+                        title="Follow me on Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            class="instagram-icon" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.5.6.6.3 1 .7 1.3 1.3.3.5.5 1.3.6 2.5.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.6 2.5-.3.6-.7 1-1.3 1.3-.5.3-1.3.5-2.5.6-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.5-.6-.6-.3-1-.7-1.3-1.3-.3-.5-.5-1.3-.6-2.5C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-2 .6-2.5.3-.6.7-1 1.3-1.3.5-.3 1.3-.5 2.5-.6C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7 .1 5.6.2 4.5.5 3.7 1c-.9.5-1.6 1.2-2.1 2.1C1 4.5.7 5.6.6 7 .5 8.3.5 8.7.5 12s0 3.7.1 5c.1 1.4.3 2.5.7 3.3.5.9 1.2 1.6 2.1 2.1.8.5 1.9.7 3.3.7 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.4-.1 2.5-.3 3.3-.7.9-.5 1.6-1.2 2.1-2.1.5-.8.7-1.9.7-3.3.1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.4-.3-2.5-.7-3.3-.5-.9-1.2-1.6-2.1-2.1C19.5.5 18.4.3 17 .2 15.7.1 15.3.1 12 .1z" />
+                            <path
+                                d="M12 5.8A6.2 6.2 0 1 0 18.2 12 6.2 6.2 0 0 0 12 5.8zm0 10.2A4 4 0 1 1 16 12a4 4 0 0 1-4 4z" />
+                            <circle cx="18.4" cy="5.6" r="1.44" />
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com/@mjrr253" target="_blank" class="social-link tiktok"
+                        title="Follow me on TikTok">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            class="tiktok-icon" viewBox="0 0 24 24">
+                            <path
+                                d="M12.07 2h3.58a5.36 5.36 0 0 0 4.35 4.35v3.57a8.9 8.9 0 0 1-4.43-1.2v6.79a6.42 6.42 0 1 1-6.43-6.41 6.58 6.58 0 0 1 1.21.12v3.7a2.7 2.7 0 1 0 2.7 2.7V2z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 <span class="highlight">Maulana Jafar Sidiq</span>. All rights reserved.</p>
+                <p>Web Developer & Student | SMKN 69 Jakarta</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        // Fungsi toggle menu di handphone
+        document.getElementById('menuToggle').addEventListener('click', function () {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('show');
+        });
+
+
+        // Three.js Background
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ canvas: document.querySelector('#canvas') });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+
+        // Create particles
+        const particlesGeometry = new THREE.BufferGeometry();
+        const particlesCount = 5000;
+        const posArray = new Float32Array(particlesCount * 3);
+
+        for (let i = 0; i < particlesCount * 3; i++) {
+            posArray[i] = (Math.random() - 0.5) * 5;
+        }
+
+        particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+
+        const particlesMaterial = new THREE.PointsMaterial({
+            size: 0.005,
+            color: '#00ff88'
+        });
+
+        const particlesMesh = new THREE.Points(particlesGeometry, particlesMaterial);
+        scene.add(particlesMesh);
+
+        camera.position.z = 2;
+
+        // Animation
+        function animate() {
+            requestAnimationFrame(animate);
+            particlesMesh.rotation.x += 0.0005;
+            particlesMesh.rotation.y += 0.0005;
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const section = document.querySelector(this.getAttribute('href'));
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Skills progress bar animation
+        function animateSkillBars() {
+            const skillBars = document.querySelectorAll('.skill-progress');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const progressBar = entry.target;
+                        const width = progressBar.getAttribute('data-width');
+                        setTimeout(() => {
+                            progressBar.style.width = width + '%';
+                        }, 500);
+                        observer.unobserve(progressBar);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            skillBars.forEach(bar => {
+                observer.observe(bar);
+            });
+        }
+
+        // Initialize skill bars animation
+        animateSkillBars();
+
+        // Add some interactivity to skill cards
+        document.querySelectorAll('.skill-card').forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+
+            card.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Initialize EmailJS
+        (function () {
+            emailjs.init("a6SVi1vDpdk6AFRvZ"); // Ganti dengan public key Anda
+        })();
+
+        // Contact form functionality
+        document.querySelector('.contact-form form').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = this.querySelector('input[type="text"]').value;
+            const email = this.querySelector('input[type="email"]').value;
+            const message = this.querySelector('textarea').value;
+            const button = this.querySelector('button');
+
+            // Validasi form
+            if (!name || !email || !message) {
+                alert('Mohon lengkapi semua field!');
+                return;
+            }
+
+            // Disable button dan ubah text
+            button.disabled = true;
+            button.textContent = 'Mengirim...';
+
+            // Kirim email menggunakan EmailJS
+            emailjs.send("service_rr6qpqt", "template_j4fzeci", {
+                from_name: name,
+                from_email: email,
+                message: message,
+                to_name: "Jafar", // Nama Anda
+            })
+                .then(function () {
+                    // Sukses
+                    button.textContent = 'Pesan Terkirim!';
+                    button.style.background = '#00cc6a';
+                    button.classList.add('success');
+
+                    // Reset form
+                    document.querySelector('.contact-form form').reset();
+
+                    // Reset button setelah 3 detik
+                    setTimeout(() => {
+                        button.disabled = false;
+                        button.textContent = 'Send Message';
+                        button.style.background = '#00ff88';
+                        button.classList.remove('success');
+                    }, 3000);
+
+                }, function (error) {
+                    // Error
+                    console.log('FAILED...', error);
+                    button.disabled = false;
+                    button.textContent = 'Gagal Kirim';
+                    button.style.background = '#ff4757';
+
+                    setTimeout(() => {
+                        button.textContent = 'Send Message';
+                        button.style.background = '#00ff88';
+                    }, 3000);
+                });
+        });
+
+        // Smooth scrolling animation observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.about-content h2, .about-content p, .experience-card-wrapper').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Enhanced hover effects for experience cards
+        document.querySelectorAll('.experience-card').forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 10px 30px rgba(0, 255, 136, 0.3)';
+            });
+
+            card.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'none';
+            });
+        });
+
+        // Add typing effect to about content - FIXED VERSION 2
+        function typeWriter(element, speed = 50) {
+            const originalHTML = element.innerHTML;
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = originalHTML;
+            const textContent = tempDiv.textContent || tempDiv.innerText || '';
+
+            element.innerHTML = '';
+            let i = 0;
+
+            function type() {
+                if (i < textContent.length) {
+                    let currentChar = textContent.charAt(i);
+                    let span = document.createElement('span');
+                    span.textContent = currentChar;
+                    element.appendChild(span);
+                    i++;
+                    setTimeout(type, speed);
+                } else {
+                    // Setelah selesai typing, kembalikan HTML asli dengan styling
+                    setTimeout(() => {
+                        element.innerHTML = originalHTML;
+                    }, 500);
+                }
+            }
+            type();
+        }
+
+        // Initialize typing effect when about section is visible - FIXED VERSION 2
+        const aboutSection = document.querySelector('#about');
+        const aboutObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const paragraphs = entry.target.querySelectorAll('.about-content p');
+                    paragraphs.forEach((p, index) => {
+                        setTimeout(() => {
+                            typeWriter(p, 30);
+                        }, index * 1000);
+                    });
+                    aboutObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        aboutObserver.observe(aboutSection);
+
+
+        // Add interactive effects to footer
+        document.addEventListener('DOMContentLoaded', function () {
+            const footer = document.querySelector('footer');
+            const socialLinks = document.querySelectorAll('.social-link');
+
+            // Intersection Observer for footer animation
+            const footerObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+
+                        // Animate social links with stagger effect
+                        socialLinks.forEach((link, index) => {
+                            setTimeout(() => {
+                                link.style.opacity = '1';
+                                link.style.transform = 'translateY(0) scale(1)';
+                            }, index * 200);
+                        });
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            // Initial state for animation
+            footer.style.opacity = '0';
+            footer.style.transform = 'translateY(50px)';
+            footer.style.transition = 'all 0.8s ease-out';
+
+            socialLinks.forEach(link => {
+                link.style.opacity = '0';
+                link.style.transform = 'translateY(30px) scale(0.8)';
+                link.style.transition = 'all 0.6s ease-out';
+            });
+
+            footerObserver.observe(footer);
+
+            // Add click ripple effect
+            socialLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    const ripple = document.createElement('span');
+                    const rect = this.getBoundingClientRect();
+                    const size = Math.max(rect.width, rect.height);
+                    const x = e.clientX - rect.left - size / 2;
+                    const y = e.clientY - rect.top - size / 2;
+
+                    ripple.style.width = ripple.style.height = size + 'px';
+                    ripple.style.left = x + 'px';
+                    ripple.style.top = y + 'px';
+                    ripple.style.position = 'absolute';
+                    ripple.style.borderRadius = '50%';
+                    ripple.style.background = 'rgba(255, 255, 255, 0.3)';
+                    ripple.style.transform = 'scale(0)';
+                    ripple.style.animation = 'ripple 0.6s linear';
+                    ripple.style.pointerEvents = 'none';
+
+                    this.appendChild(ripple);
+
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                });
+            });
+
+            // Add CSS for ripple animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes ripple {
+                    to {
+                        transform: scale(4);
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+
+            // Update copyright year dynamically
+            const currentYear = new Date().getFullYear();
+            const copyrightText = document.querySelector('.copyright p');
+            copyrightText.innerHTML = copyrightText.innerHTML.replace('2025', currentYear);
+        });
+
+        // Smooth scroll to top when footer logo is clicked
+        document.querySelector('.footer-logo').addEventListener('click', function () {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+
+        // Tambahkan script ini setelah Three.js setup, sebelum animate function
+
+        // Responsive Three.js particles
+        function updateParticlesForMobile() {
+            const isMobile = window.innerWidth <= 768;
+            const isSmallMobile = window.innerWidth <= 480;
+
+            if (isSmallMobile) {
+                particlesMaterial.size = 0.003;
+                // Reduce particles count for better performance
+                scene.remove(particlesMesh);
+
+                const mobileParticlesGeometry = new THREE.BufferGeometry();
+                const mobileParticlesCount = 2000; // Reduced count
+                const mobilePosArray = new Float32Array(mobileParticlesCount * 3);
+
+                for (let i = 0; i < mobileParticlesCount * 3; i++) {
+                    mobilePosArray[i] = (Math.random() - 0.5) * 3;
+                }
+
+                mobileParticlesGeometry.setAttribute('position', new THREE.BufferAttribute(mobilePosArray, 3));
+                const mobileParticlesMesh = new THREE.Points(mobileParticlesGeometry, particlesMaterial);
+                scene.add(mobileParticlesMesh);
+
+                // Update global reference
+                window.particlesMesh = mobileParticlesMesh;
+            } else if (isMobile) {
+                particlesMaterial.size = 0.004;
+                // Moderate reduction for tablets
+                scene.remove(particlesMesh);
+
+                const tabletParticlesGeometry = new THREE.BufferGeometry();
+                const tabletParticlesCount = 3000;
+                const tabletPosArray = new Float32Array(tabletParticlesCount * 3);
+
+                for (let i = 0; i < tabletParticlesCount * 3; i++) {
+                    tabletPosArray[i] = (Math.random() - 0.5) * 4;
+                }
+
+                tabletParticlesGeometry.setAttribute('position', new THREE.BufferAttribute(tabletPosArray, 3));
+                const tabletParticlesMesh = new THREE.Points(tabletParticlesGeometry, particlesMaterial);
+                scene.add(tabletParticlesMesh);
+
+                // Update global reference
+                window.particlesMesh = tabletParticlesMesh;
+            }
+        }
+
+        // Call on initial load
+        updateParticlesForMobile();
+
+        // Update animate function untuk menggunakan global reference
+        function animate() {
+            requestAnimationFrame(animate);
+            const currentMesh = window.particlesMesh || particlesMesh;
+            currentMesh.rotation.x += 0.0005;
+            currentMesh.rotation.y += 0.0005;
+            renderer.render(scene, camera);
+        }
+
+        // Enhanced window resize handler
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+
+            // Update particles for new screen size
+            updateParticlesForMobile();
+        });
+
+        // Mobile-specific touch interactions
+        if ('ontouchstart' in window) {
+            // Add touch-friendly interactions
+            document.querySelectorAll('.skill-card, .project-card, .history-card').forEach(card => {
+                card.addEventListener('touchstart', function () {
+                    this.style.transform = 'scale(0.98)';
+                });
+
+                card.addEventListener('touchend', function () {
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 150);
+                });
+            });
+
+            // Prevent zoom on double tap for form inputs
+            document.querySelectorAll('input, textarea, button').forEach(element => {
+                element.addEventListener('touchend', function (e) {
+                    e.preventDefault();
+                    this.focus();
+                });
+            });
+        }
+
+        // Optimize scroll performance for mobile
+        let ticking = false;
+        function updateOnScroll() {
+            // Your scroll-based animations here
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                requestAnimationFrame(updateOnScroll);
+                ticking = true;
+            }
+        });
+
+        // Mobile navigation improvements
+        document.addEventListener('DOMContentLoaded', function () {
+            const nav = document.querySelector('nav');
+            let lastScrollTop = 0;
+
+            // Hide/show navigation on scroll for mobile
+            if (window.innerWidth <= 768) {
+                window.addEventListener('scroll', function () {
+                    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+                    if (scrollTop > lastScrollTop && scrollTop > 100) {
+                        // Scrolling down
+                        nav.style.transform = 'translateY(-100%)';
+                    } else {
+                        // Scrolling up
+                        nav.style.transform = 'translateY(0)';
+                    }
+
+                    lastScrollTop = scrollTop;
+                });
+
+                nav.style.transition = 'transform 0.3s ease-in-out';
+            }
+        });
+
+        // Lazy loading for images on mobile
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            img.src = img.dataset.src;
+                            img.removeAttribute('data-src');
+                            observer.unobserve(img);
+                        }
+                    }
+                });
+            });
+            
+            // Apply to images that need lazy loading
+            document.querySelectorAll('img[data-src]').forEach(img => {
+                imageObserver.observe(img);
+            });
+        }
+    </script>
+</body>
+
+</html>
